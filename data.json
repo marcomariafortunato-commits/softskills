@@ -4,7 +4,6 @@
     "sottotitolo": "Ruolo, relazioni, stakeholder e punti delicati",
     "descrizione": "Il Servizio Ciclo passivo presidia la fase contabile e di pagamento delle spese dell'Ateneo. Non si limita al pagamento delle fatture, ma garantisce correttezza, tracciabilità, tempi di pagamento, rapporti con tesoreria e supporto ai controlli."
   },
-
   "centrale": {
     "nome": "Sergio Grazioli",
     "ruolo": "Responsabile Servizio Ciclo passivo",
@@ -14,81 +13,188 @@
     "dimensione": "11 persone afferenti, incluso il responsabile",
     "sintesi": "Presidio contabile-amministrativo del ciclo della spesa dell'Ateneo."
   },
-
   "cosaFa": [
-    { "id": "cf01", "titolo": "Registrazioni contabili", "descrizione": "Registra in contabilità i movimenti del ciclo passivo, cioè le spese dell'Ateneo.", "perche": "È la base di ogni pagamento tracciabile e di un bilancio attendibile." },
-    { "id": "cf02", "titolo": "Ordinativi di pagamento fatture", "descrizione": "Emette gli ordinativi con cui l'Ateneo paga le fatture dei fornitori.", "perche": "Da qui dipendono tempi di pagamento e rapporto con i fornitori." },
-    { "id": "cf03", "titolo": "Ordinativi per generici di spesa", "descrizione": "Gestisce i pagamenti che non passano da fattura (generici di spesa).", "perche": "Copre uscite necessarie ma fuori dal ciclo fattura, con proprie regole." },
-    { "id": "cf04", "titolo": "Rimborsi missioni", "descrizione": "Liquida i rimborsi delle missioni del personale.", "perche": "Tocca direttamente le aspettative economiche di chi ha viaggiato per l'Ateneo." },
-    { "id": "cf05", "titolo": "Supporto alla rendicontazione", "descrizione": "Fornisce il dato contabile per rendicontare contributi e finanziamenti da terzi.", "perche": "Un dato sbagliato può compromettere la rendicontazione di un progetto." },
-    { "id": "cf06", "titolo": "Piattaforma certificazione crediti", "descrizione": "Gestisce la Piattaforma dei Crediti Commerciali (PCC) su cui transitano fatture e pagamenti.", "perche": "È lo strumento con cui lo Stato misura i debiti e i tempi della PA." },
-    { "id": "cf07", "titolo": "Indicatore tempestività pagamenti", "descrizione": "Calcola l'indicatore che misura la puntualità con cui l'Ateneo paga.", "perche": "È un dato pubblico e soggetto a monitoraggio: espone l'ente." },
-    { "id": "cf08", "titolo": "Rapporti con Tesoreria Erariale", "descrizione": "Tiene i rapporti con la tesoreria statale che movimenta i fondi.", "perche": "Senza allineamento con la tesoreria i pagamenti non si perfezionano." },
-    { "id": "cf09", "titolo": "Rapporti con banca cassiera", "descrizione": "Dialoga con la banca che gestisce la cassa dell'Ateneo.", "perche": "È il canale tecnico attraverso cui il denaro esce materialmente." },
-    { "id": "cf10", "titolo": "Rapporti con agenti contabili", "descrizione": "Interagisce con i soggetti che maneggiano valori per conto dell'Ateneo.", "perche": "Gli agenti contabili rispondono del maneggio: serve coordinamento e riscontro." },
-    { "id": "cf11", "titolo": "Parificazione casse", "descrizione": "Verifica che i movimenti risultino allineati fra contabilità e casse.", "perche": "Disallineamenti bloccano chiusure, rendiconti e controlli." },
-    { "id": "cf12", "titolo": "Resa del conto alla Corte dei Conti", "descrizione": "Concorre alla resa del conto giudiziale verso la Corte dei Conti.", "perche": "È un adempimento con rilievo di responsabilità, non una formalità." },
-    { "id": "cf13", "titolo": "Supporto ai controlli", "descrizione": "Assiste il Collegio dei Revisori e i controlli ispettivi economico-fiscali.", "perche": "Ogni pagamento deve poter essere ricostruito e giustificato a richiesta." }
+    {
+      "id": "cf01",
+      "titolo": "Registrazioni contabili",
+      "descrizione": "Registra in contabilità i movimenti del ciclo passivo, cioè le spese dell'Ateneo.",
+      "perche": "È la base di ogni pagamento tracciabile e di un bilancio attendibile."
+    },
+    {
+      "id": "cf02",
+      "titolo": "Ordinativi di pagamento fatture",
+      "descrizione": "Emette gli ordinativi con cui l'Ateneo paga le fatture dei fornitori.",
+      "perche": "Da qui dipendono tempi di pagamento e rapporto con i fornitori."
+    },
+    {
+      "id": "cf03",
+      "titolo": "Ordinativi per generici di spesa",
+      "descrizione": "Gestisce i pagamenti che non passano da fattura (generici di spesa).",
+      "perche": "Copre uscite necessarie ma fuori dal ciclo fattura, con proprie regole."
+    },
+    {
+      "id": "cf04",
+      "titolo": "Rimborsi missioni",
+      "descrizione": "Liquida i rimborsi delle missioni del personale.",
+      "perche": "Tocca direttamente le aspettative economiche di chi ha viaggiato per l'Ateneo."
+    },
+    {
+      "id": "cf05",
+      "titolo": "Supporto alla rendicontazione",
+      "descrizione": "Fornisce il dato contabile per rendicontare contributi e finanziamenti da terzi.",
+      "perche": "Un dato sbagliato può compromettere la rendicontazione di un progetto."
+    },
+    {
+      "id": "cf06",
+      "titolo": "Piattaforma certificazione crediti",
+      "descrizione": "Gestisce la Piattaforma dei Crediti Commerciali (PCC) su cui transitano fatture e pagamenti.",
+      "perche": "È lo strumento con cui lo Stato misura i debiti e i tempi della PA."
+    },
+    {
+      "id": "cf07",
+      "titolo": "Indicatore tempestività pagamenti",
+      "descrizione": "Calcola l'indicatore che misura la puntualità con cui l'Ateneo paga.",
+      "perche": "È un dato pubblico e soggetto a monitoraggio: espone l'ente."
+    },
+    {
+      "id": "cf08",
+      "titolo": "Rapporti con Tesoreria Erariale",
+      "descrizione": "Tiene i rapporti con la tesoreria statale che movimenta i fondi.",
+      "perche": "Senza allineamento con la tesoreria i pagamenti non si perfezionano."
+    },
+    {
+      "id": "cf09",
+      "titolo": "Rapporti con banca cassiera",
+      "descrizione": "Dialoga con la banca che gestisce la cassa dell'Ateneo.",
+      "perche": "È il canale tecnico attraverso cui il denaro esce materialmente."
+    },
+    {
+      "id": "cf10",
+      "titolo": "Rapporti con agenti contabili",
+      "descrizione": "Interagisce con i soggetti che maneggiano valori per conto dell'Ateneo.",
+      "perche": "Gli agenti contabili rispondono del maneggio: serve coordinamento e riscontro."
+    },
+    {
+      "id": "cf11",
+      "titolo": "Parificazione casse",
+      "descrizione": "Verifica che i movimenti risultino allineati fra contabilità e casse.",
+      "perche": "Disallineamenti bloccano chiusure, rendiconti e controlli."
+    },
+    {
+      "id": "cf12",
+      "titolo": "Resa del conto alla Corte dei Conti",
+      "descrizione": "Concorre alla resa del conto giudiziale verso la Corte dei Conti.",
+      "perche": "È un adempimento con rilievo di responsabilità, non una formalità."
+    },
+    {
+      "id": "cf13",
+      "titolo": "Supporto ai controlli",
+      "descrizione": "Assiste il Collegio dei Revisori e i controlli ispettivi economico-fiscali.",
+      "perche": "Ogni pagamento deve poter essere ricostruito e giustificato a richiesta."
+    }
   ],
-
   "componenti": {
-    "nota": "Dalla rubrica risultano 11 persone afferenti, incluso il responsabile.",
+    "nota": "Dalla rubrica risultano 11 persone afferenti, incluso il responsabile. In questa versione è indicato per nome il solo responsabile, titolare di posizione organizzativa; gli altri componenti sono riportati in forma aggregata.",
     "elenco": [
-      "Giuseppe Barbieri",
-      "Sonia Soleri Bolis",
-      "Massimo Bordoni",
-      "Adelaide D'Alò",
-      "Catuscia Dezza",
-      "Sergio Grazioli",
-      "Claudia Isacchi",
-      "Sonia Lisotti",
-      "Milena Stobbia",
-      "Filomena Tortorella",
-      "Giulia Tuccillo"
+      "Sergio Grazioli (responsabile, posizione organizzativa)",
+      "10 unità di personale afferente al servizio"
     ],
-    "alert": "La rubrica consente di ricavare il personale afferente al servizio, ma non consente di conoscere dall'esterno la distribuzione effettiva dei carichi, le mansioni puntuali o le criticità operative interne."
+    "alert": "La rubrica consente di ricavare il numero e il personale afferente al servizio, ma non consente di conoscere dall'esterno la distribuzione effettiva dei carichi, le mansioni puntuali o le criticità operative interne. In questa versione i nominativi dei componenti diversi dal responsabile non sono pubblicati, per contenere il trattamento a quanto necessario alla finalità formativa."
   },
-
   "dove": {
     "sede": "Viale Papa Giovanni XXIII, 106",
     "palazzo": "Palazzo Rezzara",
     "citta": "Bergamo",
     "collocazione": "Quinto piano (collocazione prevalente)",
     "stanza": "Stanza 33 (responsabile)",
-    "percorso": ["Università degli Studi di Bergamo", "Palazzo Rezzara", "V piano", "Servizio Ciclo passivo"]
+    "percorso": [
+      "Università degli Studi di Bergamo",
+      "Palazzo Rezzara",
+      "V piano",
+      "Servizio Ciclo passivo"
+    ]
   },
-
   "dipendenze": {
     "intro": "Il Ciclo passivo lavora spesso a valle: la qualità del suo lavoro dipende dalla qualità delle informazioni ricevute dagli uffici a monte.",
     "gruppi": [
       {
         "chiave": "A",
         "titolo": "Uffici che generano la spesa",
-        "voci": ["Dipartimenti", "Centri", "Aree amministrative", "Servizi", "RUP", "Uffici acquisti", "Uffici ricerca", "Personale che richiede missioni e rimborsi"]
+        "voci": [
+          "Dipartimenti",
+          "Centri",
+          "Aree amministrative",
+          "Servizi",
+          "RUP",
+          "Uffici acquisti",
+          "Uffici ricerca",
+          "Personale che richiede missioni e rimborsi"
+        ]
       },
       {
         "chiave": "B",
         "titolo": "Funzioni contabili e amministrative collegate",
-        "voci": ["Servizio Bilancio e Patrimonio", "Ciclo attivo, fiscalità e compensi", "UOS Processi contabili", "Direzione Generale", "Settore Risorse finanziarie e Bilancio"]
+        "voci": [
+          "Servizio Bilancio e Patrimonio",
+          "Ciclo attivo, fiscalità e compensi",
+          "UOS Processi contabili",
+          "Direzione Generale",
+          "Settore Risorse finanziarie e Bilancio"
+        ]
       },
       {
         "chiave": "C",
         "titolo": "Sistemi e documenti necessari",
-        "voci": ["Fatture", "Documenti contabili", "Atti amministrativi presupposti", "Imputazione corretta della spesa", "Autorizzazioni", "Dati per la rendicontazione", "Piattaforme contabili", "Piattaforma certificazione crediti"]
+        "voci": [
+          "Fatture",
+          "Documenti contabili",
+          "Atti amministrativi presupposti",
+          "Imputazione corretta della spesa",
+          "Autorizzazioni",
+          "Dati per la rendicontazione",
+          "Piattaforme contabili",
+          "Piattaforma certificazione crediti"
+        ]
       }
     ]
   },
-
   "stakeholder": {
-    "interni": ["Direzione Generale", "Responsabile Settore Risorse finanziarie e Bilancio", "Dipartimenti", "Centri", "Aree e servizi", "RUP", "Uffici acquisti", "Uffici ricerca", "Personale docente", "Personale ricercatore", "Personale tecnico-amministrativo", "Servizio Bilancio e Patrimonio", "Ciclo attivo, fiscalità e compensi", "UOS Processi contabili"],
-    "esterni": ["Fornitori", "Creditori dell'Ateneo", "Banca cassiera", "Tesoreria Erariale", "Agenti contabili", "Collegio dei Revisori", "Corte dei Conti", "Soggetti ispettivi economico-fiscali", "Soggetti finanziatori"]
+    "interni": [
+      "Direzione Generale",
+      "Responsabile Settore Risorse finanziarie e Bilancio",
+      "Dipartimenti",
+      "Centri",
+      "Aree e servizi",
+      "RUP",
+      "Uffici acquisti",
+      "Uffici ricerca",
+      "Personale docente",
+      "Personale ricercatore",
+      "Personale tecnico-amministrativo",
+      "Servizio Bilancio e Patrimonio",
+      "Ciclo attivo, fiscalità e compensi",
+      "UOS Processi contabili"
+    ],
+    "esterni": [
+      "Fornitori",
+      "Creditori dell'Ateneo",
+      "Banca cassiera",
+      "Tesoreria Erariale",
+      "Agenti contabili",
+      "Collegio dei Revisori",
+      "Corte dei Conti",
+      "Soggetti ispettivi economico-fiscali",
+      "Soggetti finanziatori"
+    ]
   },
-
   "puntiDelicati": [
     {
       "id": "A",
       "titolo": "Tempestività dei pagamenti",
-      "aree": ["organizzativa", "relazionale"],
+      "aree": [
+        "organizzativa",
+        "relazionale"
+      ],
       "descrizione": "Il servizio gestisce attività collegate all'indicatore di tempestività dei pagamenti.",
       "punto": "I ritardi possono dipendere anche da uffici a monte, ma ricadono sul processo di pagamento.",
       "softSkill": "Gestione delle priorità, comunicazione chiara, capacità di sollecitare senza conflitto."
@@ -96,7 +202,9 @@
     {
       "id": "B",
       "titolo": "Correttezza dell'imputazione contabile",
-      "aree": ["contabile"],
+      "aree": [
+        "contabile"
+      ],
       "descrizione": "Ogni costo deve essere imputato correttamente.",
       "punto": "Errori di imputazione possono incidere su bilancio, budget, progetti e rendicontazioni.",
       "softSkill": "Precisione, attenzione al dettaglio, capacità di spiegare vincoli tecnici."
@@ -104,7 +212,10 @@
     {
       "id": "C",
       "titolo": "Documentazione incompleta",
-      "aree": ["relazionale", "controllo"],
+      "aree": [
+        "relazionale",
+        "controllo"
+      ],
       "descrizione": "Il pagamento richiede presupposti documentali e amministrativi corretti.",
       "punto": "Gli uffici richiedenti possono percepire il controllo come un rallentamento.",
       "softSkill": "Assertività, orientamento al servizio, negoziazione interna."
@@ -112,7 +223,10 @@
     {
       "id": "D",
       "titolo": "Pressione per pagare rapidamente",
-      "aree": ["relazionale", "organizzativa"],
+      "aree": [
+        "relazionale",
+        "organizzativa"
+      ],
       "descrizione": "Fornitori, uffici e strutture possono chiedere urgenze.",
       "punto": "La rapidità non può sacrificare correttezza e tracciabilità.",
       "softSkill": "Gestione dello stress, fermezza, capacità di motivare i dinieghi."
@@ -120,7 +234,9 @@
     {
       "id": "E",
       "titolo": "Missioni e rimborsi",
-      "aree": ["relazionale"],
+      "aree": [
+        "relazionale"
+      ],
       "descrizione": "I rimborsi incidono direttamente sulle aspettative del personale.",
       "punto": "Possono emergere contestazioni su spese ammissibili o documenti mancanti.",
       "softSkill": "Empatia professionale, chiarezza, trattamento uniforme."
@@ -128,7 +244,9 @@
     {
       "id": "F",
       "titolo": "Controlli interni ed esterni",
-      "aree": ["controllo"],
+      "aree": [
+        "controllo"
+      ],
       "descrizione": "Il servizio supporta revisori, controlli ispettivi e Corte dei Conti.",
       "punto": "Ogni pagamento deve essere ricostruibile e giustificabile.",
       "softSkill": "Rigore, memoria organizzativa, capacità di lavorare sotto verifica."
@@ -136,7 +254,10 @@
     {
       "id": "G",
       "titolo": "Rapporti con tesoreria, banca e agenti contabili",
-      "aree": ["contabile", "relazionale"],
+      "aree": [
+        "contabile",
+        "relazionale"
+      ],
       "descrizione": "I flussi di pagamento richiedono allineamento con soggetti tecnici esterni.",
       "punto": "Errori o disallineamenti possono bloccare o rallentare i processi.",
       "softSkill": "Coordinamento, problem solving, comunicazione tecnica."
@@ -144,34 +265,119 @@
     {
       "id": "H",
       "titolo": "Coordinamento interno del gruppo",
-      "aree": ["organizzativa"],
+      "aree": [
+        "organizzativa"
+      ],
       "descrizione": "Il servizio ha 11 persone afferenti.",
       "punto": "Occorre garantire standard condivisi, distribuzione dei carichi e continuità operativa.",
       "softSkill": "Leadership operativa, delega, monitoraggio, gestione delle urgenze."
     }
   ],
-
   "areeCriticita": [
-    { "id": "contabile", "label": "Contabile" },
-    { "id": "relazionale", "label": "Relazionale" },
-    { "id": "organizzativa", "label": "Organizzativa" },
-    { "id": "controllo", "label": "Controllo" }
+    {
+      "id": "contabile",
+      "label": "Contabile"
+    },
+    {
+      "id": "relazionale",
+      "label": "Relazionale"
+    },
+    {
+      "id": "organizzativa",
+      "label": "Organizzativa"
+    },
+    {
+      "id": "controllo",
+      "label": "Controllo"
+    }
   ],
-
   "softSkills": [
-    { "nome": "Precisione", "criticita": ["B", "F"] },
-    { "nome": "Affidabilità", "criticita": ["B", "F", "G"] },
-    { "nome": "Comunicazione assertiva", "criticita": ["A", "C", "D"] },
-    { "nome": "Gestione dello stress", "criticita": ["D", "F"] },
-    { "nome": "Capacità di coordinamento", "criticita": ["G", "H"] },
-    { "nome": "Problem solving", "criticita": ["G"] },
-    { "nome": "Orientamento al servizio", "criticita": ["C", "E"] },
-    { "nome": "Negoziazione interna", "criticita": ["C", "D"] },
-    { "nome": "Capacità di dire no motivando", "criticita": ["C", "D"] },
-    { "nome": "Gestione delle priorità", "criticita": ["A", "H"] },
-    { "nome": "Tracciabilità", "criticita": ["B", "F"] },
-    { "nome": "Collaborazione interfunzionale", "criticita": ["A", "G", "H"] }
+    {
+      "nome": "Precisione",
+      "criticita": [
+        "B",
+        "F"
+      ]
+    },
+    {
+      "nome": "Affidabilità",
+      "criticita": [
+        "B",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "nome": "Comunicazione assertiva",
+      "criticita": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "nome": "Gestione dello stress",
+      "criticita": [
+        "D",
+        "F"
+      ]
+    },
+    {
+      "nome": "Capacità di coordinamento",
+      "criticita": [
+        "G",
+        "H"
+      ]
+    },
+    {
+      "nome": "Problem solving",
+      "criticita": [
+        "G"
+      ]
+    },
+    {
+      "nome": "Orientamento al servizio",
+      "criticita": [
+        "C",
+        "E"
+      ]
+    },
+    {
+      "nome": "Negoziazione interna",
+      "criticita": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "nome": "Capacità di dire no motivando",
+      "criticita": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "nome": "Gestione delle priorità",
+      "criticita": [
+        "A",
+        "H"
+      ]
+    },
+    {
+      "nome": "Tracciabilità",
+      "criticita": [
+        "B",
+        "F"
+      ]
+    },
+    {
+      "nome": "Collaborazione interfunzionale",
+      "criticita": [
+        "A",
+        "G",
+        "H"
+      ]
+    }
   ],
-
   "sintesiFinale": "Il Servizio Ciclo passivo è un presidio essenziale di affidabilità amministrativa: lavora a valle della spesa, ma la qualità del suo operato dipende dall'intera catena organizzativa dell'Ateneo."
 }
