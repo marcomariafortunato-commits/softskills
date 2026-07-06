@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mappa interattiva — Servizio Ciclo passivo</title>
+  <meta name="description" content="Mappa interattiva del Servizio Ciclo passivo dell'Università degli Studi di Bergamo: ruolo, relazioni, stakeholder e punti delicati." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Barra strumenti fissa: modalità di lettura e presentazione -->
+  <header class="topbar">
+    <div class="topbar__brand">
+      <span class="topbar__kicker">Università degli Studi di Bergamo</span>
+      <span class="topbar__title">Ciclo passivo · mappa</span>
+    </div>
+    <div class="topbar__controls">
+      <div class="segmented" role="group" aria-label="Livello di dettaglio">
+        <button id="btn-sintesi" class="segmented__btn is-active" aria-pressed="true">Sintesi</button>
+        <button id="btn-dettagli" class="segmented__btn" aria-pressed="false">Dettagli</button>
+      </div>
+      <button id="btn-presentazione" class="btn-ghost" aria-pressed="false">Modalità presentazione</button>
+    </div>
+  </header>
+
+  <div class="shell">
+    <!-- Navigazione laterale: rispecchia i nodi della mappa -->
+    <nav class="sidenav" aria-label="Sezioni">
+      <ol id="sidenav-list" class="sidenav__list"><!-- generato via JS --></ol>
+    </nav>
+
+    <main class="content" id="content">
+      <!-- 1 · Home / Overview + mappa -->
+      <section class="section section--hero" id="overview" data-nav="Overview">
+        <p class="eyebrow" id="hero-eyebrow"></p>
+        <h1 class="hero__title" id="hero-title"></h1>
+        <p class="hero__subtitle" id="hero-subtitle"></p>
+        <p class="hero__lead details" id="hero-lead"></p>
+
+        <figure class="map" aria-label="Mappa dei nodi del servizio">
+          <svg id="map-svg" viewBox="0 0 820 620" role="img" aria-labelledby="map-title">
+            <title id="map-title">Mappa: nodo centrale e sezioni collegate</title>
+            <g id="map-links"></g>
+            <g id="map-nodes"></g>
+          </svg>
+          <figcaption class="map__hint">Tocca un nodo per aprire la sezione corrispondente.</figcaption>
+        </figure>
+      </section>
+
+      <!-- 2 · Nodo centrale -->
+      <section class="section" id="responsabile" data-nav="Responsabile">
+        <div class="section__head"><span class="section__num">01</span><h2>Il responsabile</h2></div>
+        <article class="scheda" id="scheda-centrale"><!-- JS --></article>
+      </section>
+
+      <!-- 3 · Cosa fa -->
+      <section class="section" id="cosa-fa" data-nav="Cosa fa">
+        <div class="section__head"><span class="section__num">02</span><h2>Cosa fa</h2></div>
+        <p class="section__intro">Le attività principali del servizio. Ogni scheda spiega l'attività e perché conta.</p>
+        <div class="cards" id="cards-cosafa"><!-- JS --></div>
+      </section>
+
+      <!-- 4 · Dimensione e componenti -->
+      <section class="section" id="componenti" data-nav="Dimensione">
+        <div class="section__head"><span class="section__num">03</span><h2>Dimensione e componenti</h2></div>
+        <p class="section__intro" id="componenti-nota"></p>
+        <ul class="roster" id="roster"><!-- JS --></ul>
+        <p class="alert" id="componenti-alert"></p>
+      </section>
+
+      <!-- 5 · Dove si trova -->
+      <section class="section" id="dove" data-nav="Dove">
+        <div class="section__head"><span class="section__num">04</span><h2>Dove si trova</h2></div>
+        <div class="dove">
+          <dl class="dove__list" id="dove-list"><!-- JS --></dl>
+          <nav class="breadcrumbtrail" id="dove-percorso" aria-label="Collocazione"><!-- JS --></nav>
+        </div>
+      </section>
+
+      <!-- 6 · Da chi è servito / dipendenze -->
+      <section class="section" id="dipendenze" data-nav="Dipendenze">
+        <div class="section__head"><span class="section__num">05</span><h2>Da chi è servito</h2></div>
+        <p class="section__intro" id="dipendenze-intro"></p>
+        <div class="columns" id="dipendenze-cols"><!-- JS --></div>
+      </section>
+
+      <!-- 7 · Stakeholder -->
+      <section class="section" id="stakeholder" data-nav="Stakeholder">
+        <div class="section__head"><span class="section__num">06</span><h2>Stakeholder</h2></div>
+        <div class="filterbar" role="group" aria-label="Filtro stakeholder">
+          <button class="chip is-active" data-stk="tutti">Tutti</button>
+          <button class="chip" data-stk="interni">Interni</button>
+          <button class="chip" data-stk="esterni">Esterni</button>
+        </div>
+        <div class="orbit" id="stakeholder-orbit"><!-- JS --></div>
+      </section>
+
+      <!-- 8 · Punti delicati -->
+      <section class="section section--focus" id="punti-delicati" data-nav="Punti delicati">
+        <div class="section__head"><span class="section__num">07</span><h2>Punti delicati</h2></div>
+        <p class="section__intro">La sezione centrale per la formazione: dove il lavoro tecnico incontra le relazioni.</p>
+        <div class="filterbar" id="filtro-aree" role="group" aria-label="Filtro criticità per area">
+          <button class="chip is-active" data-area="tutte">Tutte</button>
+          <!-- aree via JS -->
+        </div>
+        <div class="cards cards--risk" id="cards-punti"><!-- JS --></div>
+      </section>
+
+      <!-- 9 · Soft skills -->
+      <section class="section" id="soft-skills" data-nav="Soft skills">
+        <div class="section__head"><span class="section__num">08</span><h2>Soft skills chiave</h2></div>
+        <p class="section__intro">Matrice soft skill · criticità collegate. Le lettere rimandano alle schede dei punti delicati.</p>
+        <div class="matrix" id="matrix"><!-- JS --></div>
+      </section>
+
+      <!-- 10 · Sintesi finale -->
+      <section class="section section--closing" id="sintesi" data-nav="Sintesi">
+        <blockquote class="closing" id="closing"><!-- JS --></blockquote>
+      </section>
+    </main>
+  </div>
+
+  <!-- Controlli della modalità presentazione (nascosti finché non attiva) -->
+  <div class="presenter" id="presenter" hidden>
+    <button class="presenter__btn" id="pres-prev" aria-label="Sezione precedente">‹</button>
+    <span class="presenter__count" id="pres-count">1 / 1</span>
+    <button class="presenter__btn" id="pres-next" aria-label="Sezione successiva">›</button>
+    <button class="presenter__exit" id="pres-exit">Esci</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
